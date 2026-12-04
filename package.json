@@ -1,0 +1,9 @@
+{
+  "name": "omar-courtz-watch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Avisa por Telegram si se liberan entradas para Omar Courtz en el Movistar Arena",
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
